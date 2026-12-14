@@ -1,0 +1,236 @@
+review_id,to_row,label,confirmation,reason
+1,6783641,S,visible,brief A excursion with immediate return to B
+2,6030692,G,,19 km after a 31 s gap
+3,6298852,B,,first recorded destination after a feasible 37 km trip
+4,6282387,N,,nearby known sites and long spacing
+5,6171363,B,,new area with long dwell after plausible travel
+6,6653025,U,,new site but distance matches typical trips and long gap
+7,6156848,N,,usual distance and familiar destination area
+8,6583874,B,,infrequent longer move with sustained activity around B
+9,6205334,N,,short local change with sparse history
+10,6151001,N,,repeated A to B transition
+11,6858101,G,,425 km after continuous activity with 9 s gap
+12,6262122,U,,longer but feasible move to a previously visited site
+13,6258557,N,,known sites and long gap
+14,5855043,S,visible,brief A excursion from sustained B activity
+15,5988909,U,,no historical profile for a plausible move
+16,6338529,N,,short trip with ample time and sustained activity
+17,6778035,S,visible,rapid alternating sessions between A and B
+18,6184602,U,,unusual feasible move but brief destination visits
+19,6634346,G,,901 km in 70 s
+20,6321474,N,,nearby familiar destination and sustained B dwell
+21,6399048,G,,22 km in 53 s
+22,6374197,N,,frequent transition and prolonged dwell
+23,6761925,N,,frequent transition with separate visits
+24,5973601,N,,short move and stable B activity
+25,6019271,N,,close sites with no rapid return
+26,6283440,N,,common close pair and sustained dwell
+27,5897717,S,visible,repeated rapid A B reversals
+28,6945734,U,,sustained destination but missing historical profile
+29,6149865,S,visible,rapid return to B and local toggling
+30,6489541,S,visible,repeated A B changes within minutes
+31,6510560,B,,rare destination and sustained dwell after feasible move
+32,6673507,N,,distance within range and historical destination
+33,6327558,B,,first destination after feasible atypically long travel
+34,6085119,U,,limited history and isolated B visit
+35,6745320,N,,ordinary distance to repeated destination after long gap
+36,6807588,N,,common nearby transition with sufficient time
+37,5850270,B,,new long trip followed by repeated destination visits
+38,6723225,N,,short transition and no rapid alternation
+39,6244248,N,,known nearby sites and slow round trip
+40,6213667,G,,59 km in 154 s
+41,6104127,S,visible,rapid sequence between A and B
+42,6566442,G,,41 km in 147 s
+43,6378741,U,,long feasible trip to known site with distant repeat
+44,6094010,U,,known B and feasible elapsed time but only 62 s idle
+45,5939689,U,,unusual distance but destination is familiar and visit brief
+46,6470544,N,,ordinary distance and prior arrivals around B
+47,6617086,U,,rare longer visit but brief activity at known B
+48,6244809,N,,local plausible trip and historical destination
+49,6889823,S,visible,alternating A and B inside three minutes
+50,6420988,S,visible,recurrent rapid A B alternation
+51,5920180,S,visible,rapid A B toggles and adjacent access
+52,6578125,N,,known transition with ample travel time
+53,6189169,G,,762 km after 31 s free interval
+54,6275941,G,,42 km in under one minute
+55,6916840,B,,unseen destination with sustained activity and feasible travel
+56,6624803,G,,46 km in just over two minutes
+57,6563612,N,,nearby visited site with ample time
+58,6105135,G,,13 km after a 33 s free interval and long source activity
+59,5965714,B,,very atypical feasible distance followed by nearby B activity
+60,6551946,N,,known route and many prior arrivals after long gap
+61,6085835,U,,new destination with moderate change in usual distance
+62,6938664,U,,long feasible trip to moderately familiar destination
+63,6391582,N,,frequent pair with changes spaced by tens of minutes
+64,6155163,B,,novel district with sustained local activity around B
+65,6901676,N,,known return route after a plausible pause
+66,6326669,N,,distance and 11 minute gap allow ordinary travel
+67,6450629,N,,similar to profile and return to familiar district
+68,6510309,U,,large deviation but B appears briefly with sparse context
+69,6791097,B,,unseen 30 km trip from a frequent origin with credible round trip
+70,6235769,U,,longer but feasible move into a known destination
+71,6714919,G,,11 km and only 51 s free after sustained source session
+72,6106027,U,,long gap and brief activity at new B
+73,6542591,S,visible,repeated rapid A B returns
+74,5913001,B,,rare feasible 23 km trip with prolonged destination dwell
+75,6605460,S,visible,rapid returns followed by repeated cycling
+76,6931273,S,visible,rapid back and forth between nearby sites
+77,5880071,N,,distance near the profile and time compatible with travel
+78,6731511,S,visible,rapid repeated A B sequence
+79,6117513,U,,no historical profile for feasible route
+80,6839533,S,visible,A B returns around the anchor within minutes
+81,6648261,B,,rare long trip relative to personal history and sustained regional activity
+82,6601762,N,,local pair with visits lasting several minutes
+83,6475811,U,,atypical feasible trip but only brief signal at B
+84,6369169,G,,23 km in 62 s and rapid reverse trajectory
+85,6103437,G,,1267 km in 281 s
+86,6899978,S,visible,rapid alternating A and B before arrival
+87,6941586,N,,familiar nearby location and long dwell
+88,6026191,B,,rare destination and a feasible longer move with sustained B dwell
+89,6349435,U,,feasible trip without historical or nearby context
+90,6564883,G,,10.7 km between session starts in 116 s
+91,6783655,S,visible,rapid alternation around the anchor
+92,5910325,N,,frequent pair with several hours of dwell
+93,6814459,N,,familiar local destination and common transition
+94,6067675,B,,unseen destination and extended B dwell after feasible travel
+95,6501554,N,,very short move without rapid cycling
+96,6457450,G,,991 km in 34 minutes is inconsistent with recorded access
+97,6090202,G,,63 km with 54 s free interval
+98,6185647,S,visible,several fast returns around A and B
+99,6128690,G,,19 km in under three minutes with short idle time
+100,6455432,N,,nearby locations and no evidence of repeated switches
+101,6071217,U,,unfamiliar plausible trip but no supporting destination dwell
+102,6311402,G,,13 km in 120 s free interval with sustained source activity
+103,6781170,B,,unseen lengthy route and prolonged activity around B
+104,5990716,S,visible,rapid A B reversals preceding and following anchor
+105,6212694,B,,new site after longer feasible route with sustained access
+106,6335598,N,,known pair with changes spaced by minutes to hours
+107,6247972,G,,1210 km in 399 s
+108,6331442,B,,rare 13 km trip compared with subkilometre profile
+109,6554464,U,,unfamiliar site but modest deviation and fleeting visit
+110,6810712,B,,first arrival after atypically long feasible move with extended dwell
+111,6293118,U,,unfamiliar longer trip with very brief B visit
+112,6273516,U,,rare longer move but limited neighborhood evidence
+113,6019046,B,,new destination with multiple sessions over the next two hours
+114,6855489,N,,known nearby route with long gap
+115,6518825,B,,unseen district and sustained nearby sessions after plausible travel
+116,6217617,U,,longer move but little historical context
+117,6723012,N,,known short trip followed by stable B activity
+118,6552145,N,,frequent transition with adequate time for the short distance
+119,6624514,U,,first arrival but sparse short sessions after a long gap
+120,6601107,S,visible,rapid repeated A B changes
+121,6840953,B,,new destination with forty minute dwell and longer trip than usual
+122,6353263,S,visible,quick return to B after brief A association
+123,6692553,G,,688 km in just over two minutes
+124,6579049,S,visible,clear repeated A and B alternation
+125,6207462,S,visible,short A excursion from B with immediate return
+126,6398634,B,,new site and sustained destination dwell after atypical feasible trip
+127,6832940,N,,ordinary distance and long gap
+128,6095794,N,,frequent local pair and long gap
+129,5961861,N,,familiar pair and enough time for the short trip
+130,6239409,G,,37 km after 60 s free interval
+131,5978983,N,,local move within usual distances and long destination dwell
+132,6731508,S,visible,fast cycling between A and B
+133,5866500,U,,new longer trip with a short visit and little subsequent context
+134,6445785,G,,9 km with only 30 s free after a long source session
+135,6226866,U,,longer commute into an already familiar district
+136,6118738,N,,frequent nearby pair and slow return
+137,6756749,N,,local change followed by prolonged activity
+138,5866069,N,,nearby sites with visits separated by tens of minutes
+139,6370821,S,visible,rapid B A B cycle in local area
+140,6929662,S,visible,repeated fast returns and adjacent access
+141,6306104,N,,A to B previously common from this origin and plausible dwell
+142,6071282,N,,short familiar transition without fast reversal
+143,5905957,N,,common pair with normal spacing
+144,6528350,N,,local move below usual distance with long gap
+145,6243765,N,,nearby district is familiar in the session sequence
+146,6330436,B,,novel destination with a feasible longer trip and sustained nearby access
+147,6599681,N,,subkilometre move with no sustained alternation
+148,6541788,N,,distance below typical and ample time
+149,5857560,N,,usual distance to a familiar destination
+150,5991708,U,,longer trip to a rare B but limited destination context
+151,6575790,N,,familiar local site and no quick bouncing
+152,5861468,N,,familiar destination after a long gap
+153,6018153,S,visible,repeated rapid cycling across nearby sites
+154,6919254,U,,rare longer route but ample unobserved travel time
+155,6286993,G,,56 km in about four minutes
+156,6042734,U,,missing personal history for a plausible trip
+157,6744925,U,,no historical profile to judge 30 km trip
+158,6205312,G,,10 km with 27 s free interval
+159,6301095,N,,familiar area and routine distance
+160,6036487,N,,frequent close transition with sustained B access
+161,6710902,N,,distance near baseline and very brief B access
+162,6784866,B,,new region after a clear departure from a short-distance routine
+163,6265689,N,,familiar district and long gap
+164,6067889,S,visible,rapid turns between A and B with short sessions
+165,6045061,S,visible,repeated reversals over seconds
+166,6105587,N,,familiar close sites with multi-hour sessions
+167,6533321,N,,frequent pair and spacing consistent with ordinary travel
+168,5982219,U,,rare exact arrival but surrounding B region already familiar
+169,6735809,N,,frequent pair and lengthy source and destination sessions
+170,5947496,U,,few historical transitions despite familiar destination
+171,6494572,B,,new region after atypical feasible 39 km move with long dwell
+172,5994619,N,,routine short change with long ensuing dwell
+173,6923016,N,,distance below baseline and only a brief B visit
+174,6894926,S,visible,repeated fast switching into A or B
+175,5933939,S,visible,rapid repeated returns across adjacent sites
+176,6742134,B,,rare atypical feasible trip with repeated B attachments
+177,5868678,G,,924 km in under one minute
+178,6141604,N,,familiar return route after long pause
+179,6224140,N,,known close pair with adequate time
+180,6160318,N,,local movement with sustained B dwell and enough time
+181,5945566,S,visible,short excursion from B ending with immediate return
+182,6937614,U,,brief A visit but earlier and later B visits are time-separated
+183,6378522,S,visible,rapid B A B followed by a return to A
+184,6284319,N,,familiar pair and feasible timing
+185,6901860,S,visible,quick return after a short A session
+186,6520245,B,,unseen region after plausible long trip with repeated destination access
+187,6365238,N,,very short local move without rapid return
+188,6343774,S,visible,fast A B cycling on both sides of anchor
+189,6384668,U,,longer trip but fleeting destination and limited follow-up
+190,6036116,S,visible,rapid alternating sequence with another immediate return
+191,6699466,N,,familiar nearby route and prolonged B dwell
+192,6017402,N,,familiar sites and no rapid cycling
+193,6367207,U,,novel longer move but transient B and no confirming nearby dwell
+194,6041791,G,,72 km and 34 s free after continuous source access
+195,6878768,B,,novel district and sustained activity around B after long feasible move
+196,5995845,U,,atypical destination but little sustained B evidence
+197,6258151,B,,unusual feasible journey and long nearby sessions
+198,6692554,G,,687 km in 86 s with rapid return
+199,6282951,N,,nearby repeated route with long gap
+200,6924697,U,,speed inferred from idle time is high but starts allow ordinary travel
+201,6773179,G,,9.4 km in 91 s with a repeated fast return
+202,6136624,U,,rare but plausible trip and limited history
+203,6461742,S,visible,rapid alternation before anchor
+204,6394191,N,,frequent trip matching personal distance profile
+205,6312453,S,visible,rapid local reversals around A and B
+206,6346134,B,,first destination after feasible atypical trip with sustained activity
+207,6503249,U,,novel route but short visits and poor context for destination
+208,5864787,G,,993 km in around five minutes
+209,6791652,U,,long feasible trip with little sustained destination activity
+210,6831768,U,,longer feasible trip with previous B arrivals
+211,6365896,S,visible,rapid return from a brief A excursion
+212,5993837,U,,long feasible trip with insufficient personal history
+213,6020867,U,,long gap with too little history for unusual route inference
+214,6463043,N,,familiar sites with long separation between visits
+215,6169382,N,,short plausible movement with sustained activity at B
+216,6430396,U,,atypical travel distance but no supported B dwell
+217,6274146,N,,familiar local destination with prolonged sessions
+218,5948061,B,,new distant destination with long dwell after plausible elapsed time
+219,5890438,S,visible,fast near-site sequence including rapid B A B
+220,6388800,B,,rare destination with marked relative deviation and prolonged B access
+221,6528226,U,,longer but feasible trip into a visited site
+222,6288416,B,,new atypically distant site with sustained dwell and plausible return
+223,6292505,N,,familiar short trip with prolonged nearby access
+224,6298502,S,visible,repeated nearby switches around the anchor
+225,6258278,B,,first destination and sustained dwell after plausible longer move
+226,6110544,B,,new district with sustained stay after unusual feasible trip
+227,6931271,S,visible,repeated quick returns involving both sites
+228,6748112,U,,sparse history for a plausible moderate-distance trip
+229,6033148,U,,long relative jump into a previously visited area
+230,6350604,B,,new destination with prolonged access after feasible atypical travel
+231,6179888,N,,distance matches the user's profile and elapsed time is plausible
+232,6468549,U,,no personal history to evaluate a feasible change
+233,6942072,B,,long atypical trip to a rare destination and sustained local access
+234,6327609,B,,unseen site and extended activity after plausible atypical trip
+235,6590430,N,,near-typical distance and enough idle time

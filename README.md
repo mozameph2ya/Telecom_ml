@@ -7,7 +7,7 @@
 | Длительность сессии и следующая базовая станция | [Архив задачи 1](<Задача 1.zip>). Внутри README, зависимости и код обучения. |
 | Оценка загруженности вышки | [Архив задачи по нагрузке](<Задача. Модель оценки загруженности вышки.zip>). Внутри README, зависимости и ноутбук. |
 | Кластеризация пользователей | [Архив задачи 3](<Задача 3. Модель кластеризации.zip>). Внутри README, зависимости и ноутбуки подготовки признаков и обучения. |
-| Аномалии передвижений | [README и запуск](mobility_anomalies/README.md) · [Ноутбук с результатами](mobility_anomalies/mobility_anomalies.ipynb) |
+| Аномалии передвижений | [README и запуск](mobility_anomalies/README.md) · [Ноутбук с результатами](mobility_anomalies/mobility_study.ipynb) · [Итоговая проверка](mobility_anomalies/results/final_precision_report.json) |
 | Простои в работе вышек | [Архив задачи 5](<Задача 5.zip>). Внутри README, зависимости и ноутбук с решением. |
 
 ## Исходные данные
@@ -16,11 +16,14 @@
 
 ## Воспроизведение аномалий
 
-Установите Python 3.12 или новее, uv и JupyterLab. Из корня репозитория выполните:
+Из корня репозитория выполните:
 
 ```bash
 cd mobility_anomalies
-TELECOM_SESSIONS="$PWD/../sessions_clean.parquet" jupyter lab mobility_anomalies.ipynb
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt jupyterlab
+jupyter lab mobility_study.ipynb
 ```
 
-Выполните ячейки по порядку. Ноутбук строит переходы, сравнивает методы, воспроизводит ручной аудит и рассчитывает метки за ноябрь. Выходы сохраняются в `mobility_anomalies/build/mobility/`. Сохранённые таблицы доступны в самом ноутбуке. Для остальных задач распакуйте соответствующий архив и следуйте его README.
+Ноутбук использует общий `sessions_clean.parquet` из корня репозитория. Локальные результаты пересчёта сохраняются в `mobility_anomalies/runs/`. Для остальных задач распакуйте соответствующий архив и следуйте его README.

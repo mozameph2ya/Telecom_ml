@@ -1,0 +1,46 @@
+{
+  "run_id": "v2.0.0-ba4c875d1db0",
+  "october_days": 30,
+  "october_cards": 190,
+  "tested": 36,
+  "min_reviewed_per_model": 12,
+  "folds": {
+    "early": [
+      1,
+      11
+    ],
+    "middle": [
+      12,
+      21
+    ],
+    "late": [
+      22,
+      31
+    ]
+  },
+  "labels_sha256": "9634f68acf33065759e3f2a0fdd8d2fddacf1af459f7d979d52163ef50bdb41b",
+  "winners": {
+    "route": {
+      "task": "route",
+      "family": "CatBoost",
+      "features": "G+H+C",
+      "trial_id": "25ff0c1f9679",
+      "params": "{\"depth\": 4, \"l2_leaf_reg\": 5}",
+      "precision_at_10": 0.9083884182105949,
+      "reviewed_alerts": 16,
+      "confirmed_reviewed": 13,
+      "effective_n": 7.500053210041191
+    },
+    "technical": {
+      "task": "technical",
+      "family": "Random Forest",
+      "features": "G+S",
+      "trial_id": "844a23bb8f84",
+      "params": "{\"max_depth\": 8, \"min_samples_leaf\": 2}",
+      "precision_at_10": 1.0,
+      "reviewed_alerts": 16,
+      "confirmed_reviewed": 16,
+      "effective_n": 8.31196318011549
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "protocol": {
+    "stage": "november",
+    "run_id": "v2.0.0-ba4c875d1db0",
+    "days": 30,
+    "excluded": 1280,
+    "denominator": 600,
+    "daily_quota_per_queue": 10,
+    "freeze_sha256": "7404550b6cedef2f2a40ea2d50b0fbfe990e1b05c0ca1654526fda921f8f6d0f",
+    "cards": 144,
+    "strata": {
+      "-T": 286,
+      "T-": 286,
+      "-B": 212,
+      "B-": 212,
+      "BB": 88,
+      "TT": 14
+    }
+  },
+  "labels_sha256": "11738ece0c8a4f0eae5f4a810d4535e49578492043f4a4945a5e98eeac5f416a",
+  "checks": [
+    {
+      "policy": "incumbent",
+      "confirmed_per_100": 77.94871794871796,
+      "reviewed": 92,
+      "confirmed": 67,
+      "unclear": 24,
+      "route_confirmed_per_100": 55.8974358974359,
+      "technical_confirmed_per_100": 100.0
+    },
+    {
+      "policy": "precision_selected",
+      "confirmed_per_100": 74.75641025641026,
+      "reviewed": 92,
+      "confirmed": 65,
+      "unclear": 27,
+      "route_confirmed_per_100": 53.17948717948718,
+      "technical_confirmed_per_100": 96.33333333333333
+    }
+  ],
+  "module_sha256": "3722c62b368726e0d19d2c322d466bab853a6b3adeb40602865f3e38a5cf4bc9",
+  "reviewers": 1,
+  "delta": -3.192307692307692,
+  "delta_low": -13.653846153846155,
+  "delta_high": 6.794871794871796,
+  "adopt_challenger": false,
+  "labels": {
+    "S": 44,
+    "B": 42,
+    "U": 36,
+    "G": 21,
+    "N": 1
+  }
+}

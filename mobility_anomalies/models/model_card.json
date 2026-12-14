@@ -1,0 +1,97 @@
+{
+  "run_id": "v2.0.0-ba4c875d1db0",
+  "artifact_sha256": "c76478549eba5f9f03d5d7ee4fd7900485fd57090d534ff2b0f3ebaee58fa12a",
+  "input_schema": {
+    "route": [
+      "log_distance",
+      "log_elapsed",
+      "log_gap",
+      "log_speed",
+      "log_gap_speed",
+      "rule_score",
+      "gap_share",
+      "global_score",
+      "personal_score",
+      "relative_score",
+      "log_origin_history",
+      "log_profile_history",
+      "distance_deviation",
+      "elapsed_deviation",
+      "log_destination_visits",
+      "log_area_visits",
+      "log_personal_edge",
+      "hour_sin",
+      "hour_cos",
+      "weekend",
+      "personal_hour_surprise"
+    ],
+    "technical": [
+      "log_distance",
+      "log_elapsed",
+      "log_gap",
+      "log_speed",
+      "log_gap_speed",
+      "rule_score",
+      "gap_share",
+      "log_previous_duration",
+      "rapid_return",
+      "return_5m",
+      "return_15m",
+      "bounce_15m",
+      "log_return_time",
+      "switches_2m",
+      "switches_15m",
+      "switches_60m",
+      "log_previous_move_age"
+    ]
+  },
+  "models": {
+    "route": {
+      "family": "CatBoost",
+      "block": "G+H+C",
+      "trial_id": "65c3c1083097",
+      "params": {
+        "depth": 3,
+        "l2_leaf_reg": 8
+      },
+      "cutoff": [
+        0.9925253291066076,
+        11729914621464833491
+      ]
+    },
+    "technical": {
+      "family": "Extra Trees",
+      "block": "G+S",
+      "trial_id": "b4cb211fe86d",
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 4
+      },
+      "cutoff": [
+        0.9497713518913865,
+        11622779316455500145
+      ]
+    }
+  },
+  "daily_review_scenario": {
+    "per_channel": 10,
+    "metric": "confirmed findings per 100 queued reviews",
+    "test_cards": 144,
+    "baseline": 77.94871794871796,
+    "challenger": 74.75641025641026,
+    "paired_delta_95_interval": [
+      -13.653846153846155,
+      6.794871794871796
+    ]
+  },
+  "dependencies": {
+    "duckdb": "1.4.3",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.5.1",
+    "catboost": "1.2.8",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.2.0",
+    "joblib": "1.4.2"
+  }
+}

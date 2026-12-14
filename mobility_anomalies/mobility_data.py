@@ -1,16 +1,11 @@
-# /// script
-# requires-python = ">=3.11"
-# dependencies = ["duckdb==1.4.3"]
-# ///
+"""Pinned input, session adjacency, and experiment aggregates."""
 
-import argparse
 import hashlib
-import json
-from datetime import date
-from pathlib import Path
-from tempfile import TemporaryDirectory
 
 import duckdb
+
+
+SOURCE_DIGEST = "c61dda10f99bb1fee1136271f1afc50a297f9d216c538bfcd7ae570eb2552ae1"
 
 
 OBSERVATIONS_SQL = """
@@ -112,33 +107,6 @@ PAIR_COUNTS_SQL = """
     count(*) FILTER (WHERE usable_for_initial_baseline) AS usable_for_initial_baseline
 """
 
-PAIR_PROFILES_SQL = """
-SELECT strict_adjacent,
-    count(*) AS pairs,
-    quantile_cont(distance_km, 0.5) AS median_distance_km,
-    quantile_cont(distance_km, 0.95) AS p95_distance_km,
-    quantile_cont(elapsed_seconds / 60, 0.5) AS median_elapsed_minutes,
-    quantile_cont(elapsed_seconds / 60, 0.95) AS p95_elapsed_minutes
-FROM transitions
-GROUP BY strict_adjacent
-ORDER BY strict_adjacent DESC
-"""
-
-CANDIDATES_SQL = """
-SELECT min_distance_km, max_minutes,
-    count(to_row) AS after_dropping_unlocated,
-    count(to_row) FILTER (WHERE skipped_sessions > 0) AS across_coordinate_gap,
-    count(to_row) FILTER (WHERE strict_adjacent) AS strict_adjacent,
-    count(to_row) FILTER (WHERE usable_for_initial_baseline) AS usable_for_initial_baseline,
-    count(DISTINCT user_id) FILTER (WHERE usable_for_initial_baseline) AS usable_users
-FROM (VALUES (2, 5), (5, 10), (10, 15)) AS thresholds(min_distance_km, max_minutes)
-LEFT JOIN transitions ON distance_km >= min_distance_km
-    AND elapsed_seconds > 0 AND elapsed_seconds <= max_minutes * 60
-GROUP BY min_distance_km, max_minutes
-ORDER BY min_distance_km
-"""
-
-
 def query_rows(connection, sql):
     result = connection.execute(sql)
     columns = [column[0] for column in result.description]
@@ -168,28 +136,24 @@ def audit(connection, parquet, coverage_date, transitions_out):
         "geocoded_pairs_including_same_location": source["located_sessions"] - source["located_users"],
         "changed_location_pairs": totals,
         "changed_location_pairs_by_month": monthly,
-        "pair_profiles": query_rows(connection, PAIR_PROFILES_SQL),
-        "short_jump_candidates": query_rows(connection, CANDIDATES_SQL),
     }
 
 
-def main():
-    parser = argparse.ArgumentParser(description="Audit observed location changes in Shanghai Telecom sessions.")
-    parser.add_argument("parquet", type=Path, help="Path to sessions_clean.parquet")
-    parser.add_argument("--report", type=Path, required=True, help="Output path for the aggregate JSON report")
-    parser.add_argument("--transitions-out", type=Path, help="Optional output path for the local transition Parquet")
-    parser.add_argument("--coverage-date", type=date.fromisoformat, default=date(2014, 10, 12))
-    args = parser.parse_args()
-
-    paths = [path.resolve() for path in (args.parquet, args.report, args.transitions_out) if path is not None]
-    if len(set(paths)) != len(paths):
-        parser.error("The input and output paths must be distinct")
-
-    with TemporaryDirectory(prefix="mobility-audit-spill-") as spill:
-        with duckdb.connect(config={"memory_limit": "3GB", "threads": 4, "temp_directory": spill}) as connection:
-            report = audit(connection, args.parquet, args.coverage_date, args.transitions_out)
-    args.report.write_text(json.dumps(report, indent=2, default=str) + "\n", encoding="utf-8")
+def connect(directory):
+    return duckdb.connect(config={"threads": 4, "memory_limit": "3GB", "temp_directory": str(directory)})
 
 
-if __name__ == "__main__":
-    main()
+def verify_source(path):
+    with path.open("rb") as stream:
+        digest = hashlib.file_digest(stream, "sha256").hexdigest()
+    if digest != SOURCE_DIGEST:
+        raise ValueError("The review refers to a different version of sessions_clean.parquet")
+    return digest
+
+
+def daily_sessions(connection, path):
+    return connection.execute('''
+        SELECT CAST("start time" AS DATE) AS day, count(*) AS sessions,
+               avg((latitude IS NOT NULL AND longitude IS NOT NULL)::DOUBLE) AS geo_share
+        FROM read_parquet(?) GROUP BY day ORDER BY day
+    ''', [str(path)]).fetchdf()
